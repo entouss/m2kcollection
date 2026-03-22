@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "presets": [
+    { "bpm": 200, "label": "I love you" },
+    { "bpm": 201, "label": "Thinking of you" },
+    { "bpm": 202, "label": "Missing you" },
+    { "bpm": 203, "label": "Hugs & kisses" },
+    { "bpm": 204, "label": "Good night" },
+    { "bpm": 205, "label": "Good morning" },
+    { "bpm": 206, "label": "Be mine" },
+    { "bpm": 207, "label": "Forever yours" },
+    { "bpm": 208, "label": "You complete me" },
+    { "bpm": 209, "label": "My heart is yours" },
+
+    { "bpm": 220, "label": "Proud of you" },
+    { "bpm": 221, "label": "Home soon" },
+    { "bpm": 222, "label": "Take care" },
+    { "bpm": 223, "label": "Family first" },
+    { "bpm": 224, "label": "Miss you lots" },
+    { "bpm": 225, "label": "Always here for you" },
+    { "bpm": 226, "label": "You matter to me" },
+    { "bpm": 227, "label": "In my thoughts" },
+
+    { "bpm": 240, "label": "Here for you" },
+    { "bpm": 241, "label": "Best friends" },
+    { "bpm": 242, "label": "You got this!" },
+    { "bpm": 243, "label": "Hang out soon!" },
+    { "bpm": 244, "label": "Thanks for everything" },
+    { "bpm": 245, "label": "You inspire me" },
+    { "bpm": 246, "label": "Lucky to know you" },
+    { "bpm": 247, "label": "Always got your back" },
+
+    { "bpm": 260, "label": "Call me" },
+    { "bpm": 261, "label": "Are you okay" },
+    { "bpm": 262, "label": "On my way" },
+    { "bpm": 263, "label": "Running late" },
+    { "bpm": 264, "label": "Safe & sound" },
+    { "bpm": 265, "label": "See you soon" },
+    { "bpm": 266, "label": "Just checking in" },
+    { "bpm": 267, "label": "Meet me there" }
+  ]
+}
